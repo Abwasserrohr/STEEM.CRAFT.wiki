@@ -18,3 +18,5 @@ It contains the following data:
 |app|format|world|
 |-|-|-|
 |STEEM.CRAFT|markdown| [{"x":`chunk x-coordinate`,"z":`chunk z-coordiate`,"i":`chunk part id`,"b":"`blockid`"}] |
+
+The `world` data can increase the more and bigger chunks the world has. Due to limitations, the json metadata can't be unlimited in size, this is going to limit the size of the worlds.
