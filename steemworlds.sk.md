@@ -36,3 +36,4 @@ It contains the following data:
 |w|x|z|s|i|data|
 |-|-|-|-|-|-|
 |`the world name`|`x-coordinate of chunk`| `z-coordinate of chunk` | `number of tx needed for this chunk` | `tx part for this chunk` | `a part of a compressed and base64 encoded schematic`
+
