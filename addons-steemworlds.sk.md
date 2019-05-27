@@ -18,5 +18,6 @@ It contains the following data:
 |app|format|world|
 |-|-|-|
 |STEEM.CRAFT|markdown| [{"x":`chunk x-coordinate`,"z":`chunk z-coordiate`,"i":`chunk part id`,"b":"`blockid`"}] (this part is compressed and base64 encoded) |
+|||H4sIAAAAAAAAAHXPsQmAUAyE4VXts8FrDuycRCwcQXAER8klyHt2CmIRjVWaj5/LvGJE6SiY7jOgmKBHgbtVq3pgkwQxoPZC+g3RUhM65GP0dxBbamJnjyaZY8xIqJhmxAO5nlpOdrSklEQBAAA=|
 
 The `world` data can increase the more and bigger chunks the world has. Due to limitations, the json metadata can't be unlimited in size, this is going to limit the size of the world. Referencing all blocks is limit to a maximum of 17kb. This is why the referencing data is compressed and stored as base64.
